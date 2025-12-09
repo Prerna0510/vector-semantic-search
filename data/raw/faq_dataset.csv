@@ -1,0 +1,6 @@
+id,title,text
+1,What is Python?,"Python is a popular programming language used for web development, data analysis, automation, and more."
+2,What is a vector database?,"A vector database stores high-dimensional embeddings and is used for semantic search and AI applications."
+3,What is semantic search?,"Semantic search tries to understand the meaning behind a query instead of just keyword matching."
+4,What are embeddings?,"Embeddings are numerical vector representations of text that capture semantic similarity."
+5,What is machine learning?,"Machine learning is a subset of AI focused on allowing systems to learn from data and improve over time."
