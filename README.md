@@ -19,22 +19,21 @@ Raw CSV Dataset → ingest_data.py (cleaning) → embed_index.py (embeddings) �
 ## Project Structure
 
 vector-semantic-search/
-│
 ├── data/
-│   ├── raw/
-│   └── processed/
-│
+│ ├── raw/
+│ └── processed/
 ├── src/
-│   ├── ingest_data.py
-│   ├── embed_index.py
-│   ├── search.py
-│   ├── app.py
-│   ├── config.py
-│   └── __init__.py
-│
+│ ├── init.py
+│ ├── app.py
+│ ├── config.py
+│ ├── embed_index.py
+│ ├── ingest_data.py
+│ └── search.py
 ├── chroma_db/
 ├── requirements.txt
 └── README.md
+
+Copy code
 
 ## Setup Instructions
 
